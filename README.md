@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=LOCAL-FIRST+BACKUPS%3BENCRYPTION+%2B+DEDUPLICATION%3BRESTORE+VERIFICATION" width="100%" alt="Local-first backups, encryption, deduplication and restore verification" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/app-name"><img src="https://img.shields.io/badge/Download-Backup-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Local Vault Backup" /></a>
+  <a href="https://gitapp.lol/app/app-name"><img src="https://img.shields.io/badge/Download-Backup-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Local Vault Backup" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -34,7 +34,7 @@ Verify restores as part of your backup practice.
 
 ## Package
 
-Visit the [download page](https://gitapp.shop/app/app-name) for the package.
+Visit the [download page](https://gitapp.lol/app/app-name) for the package.
 
 ### Archive password
 
@@ -43,11 +43,11 @@ Visit the [download page](https://gitapp.shop/app/app-name) for the package.
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/app-name"><img src="https://img.shields.io/badge/Download-Backup-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Local Vault Backup" /></a>
+  <a href="https://gitapp.lol/app/app-name"><img src="https://img.shields.io/badge/Download-Backup-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Local Vault Backup" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
 
 ## Download
 
-https://gitapp.shop/app/local-vault-backup
+https://gitapp.lol/app/local-vault-backup
